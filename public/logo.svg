@@ -1,0 +1,13 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="АгроТехСервис логотип">
+  <!-- We keep logo.svg as the source in the navbar.
+       This svg simply renders your provided raster image inside. -->
+  <image
+    href="/hero-top-image.jpg?v=10"
+    xlink:href="/hero-top-image.jpg?v=10"
+    x="0"
+    y="0"
+    width="120"
+    height="120"
+    preserveAspectRatio="xMidYMid meet"
+  />
+</svg>
